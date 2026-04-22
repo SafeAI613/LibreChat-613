@@ -2926,3 +2926,13 @@ html {
 .sharepoint-picker-bg {
   background-color: #f5f5f5;
 }
+
+/* Hebrew style */
+.message-content pre code{
+  display: block ;
+  direction: ltr;
+}
+
+*{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
